@@ -1,0 +1,23 @@
+/* Gul do‘koni: kechki issiqxona: to‘q yashil fon, pushti va shaftoli ranglar, nozik Italiana sarlavhalari va Outfit matni; bosh sahifada jonli buket yig‘uvchi. */
+.groups{display:flex;flex-wrap:wrap;gap:28px 20px;align-items:flex-start}.groups .group{flex:1 1 240px}.groups .group:has(.item+.item){flex-basis:500px}.groups .group+.group{margin-top:0}.groups .items{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+:root{--bg:#fbf4f1;--surface:#fff;--ink:#14261e;--muted:#5a6b62;--line:#ecd9d2;--night:#12372a;--radius:22px;--btn-radius:999px;--display:"Italiana",Georgia,serif;--body:"Outfit",system-ui,sans-serif}
+h1,h2{font-weight:400}h1{font-size:clamp(2.6rem,5.4vw,4.6rem);line-height:1.02}h2{font-size:clamp(2rem,3.6vw,3rem)}
+.hero{background:radial-gradient(circle at 80% 30%,#1f5a43,transparent 55%),var(--night);color:#f6ece8}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,60px);align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero-copy{display:grid;gap:20px}.hero .lead{color:#cfe0d6}
+.composer{background:#0c281e;border:1px solid #2d6a50;border-radius:28px;padding:20px;display:grid;gap:12px}
+.composer svg{width:min(100%,340px);justify-self:center;display:block}
+.stems{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stems li{display:grid;grid-template-columns:1fr 40px 28px 40px;align-items:center;gap:4px;background:#12372a;border-radius:14px;padding:6px 6px 6px 14px}
+.stems button{width:40px;height:40px;border-radius:50%;border:0;background:#1f5a43;color:#fff;font-size:1.2rem;cursor:pointer}.stems button:hover{background:var(--accent);color:var(--on-accent)}
+.stems b{text-align:center}
+.total{display:flex;justify-content:space-between;align-items:baseline}.total b{font-size:1.3rem;color:var(--accent)}
+.items{gap:16px}.group-title{font:400 1.8rem var(--display)}
+.item{background:var(--surface);border-radius:var(--radius);padding:20px;display:grid;gap:6px;align-content:start;border:1px solid var(--line)}
+.item::before{content:"";height:140px;border-radius:16px;margin-bottom:8px;background:radial-gradient(circle at 35% 45%,#ff6f9a 0 22px,transparent 23px),radial-gradient(circle at 60% 35%,#ffb3c7 0 26px,transparent 27px),radial-gradient(circle at 55% 65%,#d7264f 0 20px,transparent 21px),#fdeef1}
+.item:has(.item-img)::before{display:none}
+.item-name{font-weight:600;font-size:1.15rem}.item-price{font-weight:600;font-size:1.15rem}.item-meta{color:var(--muted)}.item-link{color:#b3264f;font-weight:600}
+.visit{background:var(--night);color:#f6ece8}.visit dt{color:#a9c6b8}.visit a:not(.btn){color:#fff}.foot{background:#0a1f17}
+.form{background:#fff;border-radius:24px;padding:clamp(20px,3vw,34px)}
+@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.stems{grid-template-columns:1fr}}

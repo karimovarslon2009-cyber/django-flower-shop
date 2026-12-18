@@ -1,0 +1,30 @@
+{% extends "business_sites/base.html" %}
+{% load static %}
+{% block title %}{{ site.title }}: {{ site.hero }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1>{{ site.hero }}</h1>
+      <p class="lead">{{ site.description }}</p>
+    </div>
+    <div class="composer" data-composer>
+      <svg viewBox="0 0 300 300" aria-hidden="true"><g data-flowers></g><path d="M110 200l40 90 40-90z" fill="#e9d2b7"/><path d="M110 200l40 90 40-90" fill="none" stroke="#c9a882" stroke-width="2"/><path d="M128 240h44" stroke="#ff6f9a" stroke-width="6" stroke-linecap="round"/></svg>
+      <ul class="stems">
+        <li data-flower="atirgul" data-price="18000" data-color="#d7264f"><span>Atirgul</span><button type="button" data-minus aria-label="Atirgulni kamaytirish">−</button><b>0</b><button type="button" data-plus aria-label="Atirgul qo‘shish">+</button></li>
+        <li data-flower="lola" data-price="15000" data-color="#ff9f43"><span>Lola</span><button type="button" data-minus aria-label="Lolani kamaytirish">−</button><b>0</b><button type="button" data-plus aria-label="Lola qo‘shish">+</button></li>
+        <li data-flower="piyon" data-price="45000" data-color="#ffb3c7"><span>Piyon</span><button type="button" data-minus aria-label="Piyonni kamaytirish">−</button><b>0</b><button type="button" data-plus aria-label="Piyon qo‘shish">+</button></li>
+        <li data-flower="xrizantema" data-price="12000" data-color="#f5f0e6"><span>Xrizantema</span><button type="button" data-minus aria-label="Xrizantemani kamaytirish">−</button><b>0</b><button type="button" data-plus aria-label="Xrizantema qo‘shish">+</button></li>
+      </ul>
+      <p class="total" aria-live="polite"><span data-sum-text>Gullarni qo‘shing</span><b data-sum></b></p>
+      <a class="btn" data-order href="{% url 'contact' %}">Shu buketni buyurtma qilish</a>
+    </div>
+  </div>
+</section>
+<section class="wrap block">
+  <div class="block-head"><h2>Tayyor buketlar</h2><p>Qadoq va otkritka bepul.</p></div>
+  <div class="groups">{% include "business_sites/_items.html" %}</div>
+</section>
+{% include "business_sites/_faq.html" %}
+{% include "business_sites/_visit.html" %}
+{% endblock %}
