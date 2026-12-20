@@ -1,5 +1,7 @@
 # Gul do‘koni
 
+[![Testlar](https://github.com/karimovarslon2009-cyber/django-flower-shop/actions/workflows/tests.yml/badge.svg)](https://github.com/karimovarslon2009-cyber/django-flower-shop/actions/workflows/tests.yml)
+
 *Buketlar, kompozitsiyalar va yetkazib berish*
 
 Tayyor Django sayti: bosh sahifa, katalog, murojaat formasi va to‘liq admin panel. Barcha matn, narx, rasm va savol-javoblarni kod yozmasdan admin paneldan o‘zgartirish mumkin.
